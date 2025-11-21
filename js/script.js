@@ -43,6 +43,6 @@ function navToggle() {
   if (menu.classList.contains("flex")) {
     logo.setAttribute("src", "./images/logo-bookmark-footer.svg");
   } else {
-    logo.setSttribute("src", "./images/logo-bookmark.svg");
+    logo.setAttribute("src", "./images/logo-bookmark.svg");
   }
 }
